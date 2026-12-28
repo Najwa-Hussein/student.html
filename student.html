@@ -3,13 +3,116 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>StudentHub - Najwa Hussein</title>
+    <link rel="stylesheet" href="style.css">
 </head>
-<link rel="stylesheet" href="style.css">
 <body>
-    <h1>Student Information</h1>
-    <p>Name: asad adan</p>
-    <p>Age: 20</p>
-    <p>Grade: A</p>
+
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="logo">Student<span>Hub</span></div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#students">Students</a></li>
+                <li><a href="#video">Campus Video</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#contact" class="btn-nav">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section with Image -->
+    <section id="home" class="hero">
+        <div class="hero-grid">
+            <div class="hero-text">
+                <span class="badge">Academic Year 2026</span>
+                <h1>Modern Learning & Student Portal</h1>
+                <p>Explore student profiles, watch interactive web development tutorials, and view campus highlights in one responsive platform.</p>
+                <div class="hero-buttons">
+                    <a href="#video" class="btn-primary">Watch Video</a>
+                    <a href="#students" class="btn-secondary">Meet Students</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="https://unsplash.com" alt="Students collaborating with laptops">
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Students with Photos -->
+    <section id="students" class="container">
+        <h2 class="section-title">Featured Students</h2>
+        <div class="card-grid">
+            <div class="card">
+                <img class="profile-img" src="https://unsplash.com" alt="Najwa Hussein">
+                <h3>Najwa Hussein</h3>
+                <p class="role">Frontend & Cybersecurity Student</p>
+                <div class="details">
+                    <span>Age: <strong>21</strong></span>
+                    <span class="grade">Grade: A+</span>
+                </div>
+            </div>
+
+            <div class="card">
+                <img class="profile-img" src="https://unsplash.com" alt="Asad Adan">
+                <h3>Asad Adan</h3>
+                <p class="role">Full-Stack Web Developer</p>
+                <div class="details">
+                    <span>Age: <strong>20</strong></span>
+                    <span class="grade">Grade: A</span>
+                </div>
+            </div>
+
+            <div class="card">
+                <img class="profile-img" src="https://unsplash.com" alt="Wardo Hassan">
+                <h3>Wardo Hassan</h3>
+                <p class="role">UI/UX & Software Design</p>
+                <div class="details">
+                    <span>Age: <strong>20</strong></span>
+                    <span class="grade">Grade: A</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Video Showcase Section -->
+    <section id="video" class="video-section">
+        <div class="container">
+            <h2 class="section-title">Web Development & Coding Session</h2>
+            <p class="section-subtitle">Watch how modern HTML5, CSS3, and Git workflows come together in real projects.</p>
+            <div class="video-wrapper">
+                <video controls poster="https://unsplash.com">
+                    <source src="https://mixkit.co" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+        </div>
+    </section>
+
+    <!-- Photo Gallery Section -->
+    <section id="gallery" class="container">
+        <h2 class="section-title">Tech & Study Gallery</h2>
+        <div class="gallery-grid">
+            <div class="gallery-item">
+                <img src="https://unsplash.com" alt="Coding on laptop">
+                <div class="gallery-caption">Clean Code Setup</div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://unsplash.com" alt="Team study group">
+                <div class="gallery-caption">Group Collaboration</div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://unsplash.com" alt="Programming screen">
+                <div class="gallery-caption">Frontend Architecture</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <p>&copy; 2026 StudentHub Portal. Designed with ❤️ by <strong>Najwa Hussein</strong>.</p>
+    </footer>
+
 </body>
 </html>
